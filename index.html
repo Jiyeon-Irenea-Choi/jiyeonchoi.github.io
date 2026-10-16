@@ -497,14 +497,14 @@
 
 <!-- NAV -->
 <nav>
-  <a href="#" class="nav-name"></a>
+  <a href="#about" class="nav-name">Jiyeon Choi 崔至延</a>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#research">Research</a></li>
     <li><a href="#publications">Publications</a></li>
     <li><a href="#conferences">Presentations</a></li>
-    <li><a href="#teaching">Education</a></li>
-    <li><a href="#resources">Resources</a></li>
+    <li><a href="#teaching">Teaching</a></li>
+    <li id="nav-resources" style="display:none;"><a href="#resources">Resources</a></li>
   </ul>
 </nav>
 
@@ -545,7 +545,7 @@
   <div class="hero-text">
     <h1 class="hero-name">Jiyeon Choi</h1>
     <p class="hero-name-zh">崔至延</p>
-    <p class="hero-tagline">Scholar of East Asian classical literature and digital humanities, bridging traditional philology and computational inquiry across Korea, China, Japan, and Taiwan.</p>
+    <p class="hero-tagline">Sinologist working on Chinese texts and script culture in Korea and East Asia, reading original sources with the help of digital methods.</p>
     <div class="hero-meta">
       <span>📍 Research Professor, Dankook University IHER</span>
       <span style="font-size:1rem;">📧 <span id="email-display"></span><script>document.getElementById('email-display').textContent='neo_wandern'+'@'+'naver.com';</script></span>
@@ -563,16 +563,17 @@
   </div>
   <div class="about-grid">
     <div class="about-text">
-      <p>Scholar of East Asian classical literature and digital humanities, with cross-regional research experience across Korea, China, Japan, and Taiwan. Specializing in comparative textual analysis, digital methodologies for humanities research, and digital humanities education — grounded in qualitative literary analysis and enriched by computational tools including AI/LLM applications.</p>
+      <p>Sinologist working on Chinese texts and script culture in Korea and East Asia, with research and academic training across Korea, China, Japan, and Taiwan. My work asks how texts, scripts and knowledge moved between China and Korea, and how they were received, adapted and rewritten across East Asia — from the reception of Chinese texts in Joseon Korea and the changing forms of sinographs, to the meeting of tradition and modernity in colonial-era writing.</p>
       <p>I completed my Ph.D. in Chinese Ancient Classics at Beijing Normal University (2020), following MA training at the same institution. My academic trajectory spans undergraduate study in Korea, specialist research in Japan during my doctoral years, and postdoctoral work at Academia Sinica in Taiwan — giving me a lived, cross-cultural perspective that informs both my research and teaching.</p>
       <p>My current research seeks to thoughtfully integrate digital methodologies with East Asian classical studies — not as an end in itself, but as a means of uncovering new perspectives on the literary and cultural traditions of East Asia. I am particularly interested in how computational tools can open questions that traditional philology alone cannot easily reach.</p>
     </div>
     <div class="about-sidebar">
       <span class="sidebar-label">Research Interests · 研究興趣</span>
       <ul class="interest-list">
-        <li>Comparative Study of East Asian Classical Texts<br><small style="color:var(--muted);font-size:0.8rem">東亞古典文本比較研究</small></li>
-        <li>Digital Methodologies for Humanities Research<br><small style="color:var(--muted);font-size:0.8rem">人文學研究的數位方法論</small></li>
-        <li>Digital Humanities Education<br><small style="color:var(--muted);font-size:0.8rem">數位人文教育</small></li>
+        <li>Reception of Chinese Texts in Korea<br><small style="color:var(--muted);font-size:0.8rem">中國文獻在韓國的接受</small></li>
+        <li>Sinograph Forms in China and Korea<br><small style="color:var(--muted);font-size:0.8rem">中韓漢字字形演變</small></li>
+        <li>Tradition and Modernity in Colonial East Asia<br><small style="color:var(--muted);font-size:0.8rem">殖民地時期東亞的傳統與近代</small></li>
+        <li>Digital Methods for East Asian Sources<br><small style="color:var(--muted);font-size:0.8rem">東亞文獻的數位方法</small></li>
       </ul>
     </div>
   </div>
@@ -608,6 +609,29 @@
       </div>
     </div>
   </div>
+
+  <!-- Grants & Service -->
+  <div style="margin-top:2rem; display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:2rem;">
+    <div style="background:var(--paper); border:1px solid var(--border); padding:2rem 2.5rem;">
+      <span class="sidebar-label">Grants · 研究經費</span>
+      <ul class="interest-list">
+        <li><span><strong>National Research Foundation of Korea</strong>, Academic Research Professor (Type A), PI · 2025–2030<br><small style="color:var(--muted);font-size:0.8rem">Digital Representation across Literary Chronotopes</small></span></li>
+        <li><span><strong>Academia Sinica</strong>, Digital Humanities Research Program (Center for Digital Cultures), Co-Investigator · 2025<br><small style="color:var(--muted);font-size:0.8rem">利用GraphRAG和對讀模型構建壬辰戰爭對讀資料庫</small></span></li>
+        <li><span><strong>The Japan Foundation</strong>, Japanese Specialist Trainee Fellowship · 2018–2019</span></li>
+      </ul>
+    </div>
+    <div style="background:var(--paper); border:1px solid var(--border); padding:2rem 2.5rem;">
+      <span class="sidebar-label">Academic Service · 學術活動</span>
+      <ul class="interest-list">
+        <li><span>Member, Transnational Academic Network for Asian Literary Sinitic Studies (initiated at National Taiwan University) · 2026–</span></li>
+        <li><span>Academic Information Committee Member, Chinese Language and Literature Society (中國語文學會) · 2026–2028</span></li>
+        <li><span>External Relations Board Member, The Association of Korean Literature in Chinese (槿域漢文學會) · 2025–</span></li>
+        <li><span>Editorial Board Member, The Association of Korean Literature in Chinese · 2021–2024</span></li>
+        <li><span>Administrative Board Member, Korean Association of Hanja Education (漢文教育學會) · 2022–2024</span></li>
+        <li><span>Member, Korean Association for Digital Humanities · 2026–</span></li>
+      </ul>
+    </div>
+  </div>
 </section>
 
 <!-- RESEARCH -->
@@ -628,10 +652,10 @@
         </div>
       </div>
       <div class="research-card">
-        <span class="research-card-tag">Postdoctoral Research · 博士後研究</span>
+        <span class="research-card-tag">Digital Method · 數位方法</span>
         <h3>Constructing a Comparative Database of the Japanese Invasions of Korea (1592–1598) Using GraphRAG and Text Alignment Models</h3>
-        <p>Constructing a parallel reading database of the Veritable Records of the Ming Dynasty and the Annals of the Joseon Dynasty using GraphRAG and text alignment models. Accepted for <a href="https://dh2026.adho.org/" target="_blank" style="color:var(--accent); text-decoration:underline;">DH2026</a>.</p>
-        <p class="research-card-funder">Academia Sinica, Taipei (Jan–Dec 2025)</p>
+        <p>Locating corresponding records in the Ming and Joseon Veritable Records with GraphRAG and text alignment models (Imjin War-Align). Presented at <a href="https://doi.org/10.5281/zenodo.22135613" target="_blank" style="color:var(--accent); text-decoration:underline;">DH2026</a>; paper under revision for <em>Digital Scholarship in the Humanities</em>.</p>
+        <p class="research-card-funder">Co-Investigator — Academia Sinica Digital Humanities Research Program (Jan–Dec 2025)</p>
         <div style="margin-top:1.2rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
           <a href="https://ascdc.sinica.edu.tw/en/project/current/358" target="_blank" class="btn" style="font-size:0.82rem; padding:0.4rem 1rem;">Detail</a>
           <a href="https://openmuseum.tw/muse/curation/96c2a65e92056c9bb02fa3abfab738e0" target="_blank" class="btn" style="font-size:0.82rem; padding:0.4rem 1rem;">Open Exhibition</a>
@@ -665,9 +689,24 @@
     <button class="filter-btn active" onclick="filterPubs('all', this)">All</button>
     <button class="filter-btn" onclick="filterPubs('journal', this)">Journal Articles</button>
     <button class="filter-btn" onclick="filterPubs('book', this)">Books & Translations</button>
+    <button class="filter-btn" onclick="filterPubs('review', this)">Under Review</button>
   </div>
 
   <ul class="pub-list" id="pub-list">
+    <li class="pub-item" data-type="journal">
+      <span class="pub-year">2026</span>
+      <div>
+        <p class="pub-title">"Against the Simplified–Traditional Binary: Diachronic and Synchronic Perspectives on Korean Hancha" <em>(Forthcoming, December 2026)</em></p>
+        <p class="pub-meta">Choi, Jiyeon & Hong, Yeonok. <em>Acta Koreana</em>. <span class="pub-tag">Journal</span></p>
+      </div>
+    </li>
+    <li class="pub-item" data-type="journal">
+      <span class="pub-year">2026</span>
+      <div>
+        <p class="pub-title">"Digital Spatial Representation of Travel Records on Korea in Taiwanese Media during the Japanese Colonial Period: Source Analysis and DocuSky-Based Data Design"</p>
+        <p class="pub-meta">Choi, Jiyeon. <em>East Asian Journal of Sinology (東亞漢學研究)</em>, 23. <span class="pub-tag">Journal</span></p>
+      </div>
+    </li>
     <li class="pub-item" data-type="journal">
       <span class="pub-year">2025</span>
       <div>
@@ -680,6 +719,13 @@
       <div>
         <p class="pub-title"><a href="https://doi.org/10.15752/itkc.66..202403.209" target="_blank" style="color:var(--ink); text-decoration:underline;">"A Study on the Change of Chinese Characters in Korea Using the Database of Various Traditional Chinese Character Shapes Dictionary in Korea"</a></p>
         <p class="pub-meta">Choi, Jiyeon & Shin, Yun-su. <em>The Journal of Korean Classics</em>, 66. <span class="pub-tag">Journal</span></p>
+      </div>
+    </li>
+    <li class="pub-item" data-type="journal">
+      <span class="pub-year">2023</span>
+      <div>
+        <p class="pub-title"><a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003029214" target="_blank" style="color:var(--ink); text-decoration:underline;">"Current Status and Prospects of Chinese Character Recognition Models in Korea"</a></p>
+        <p class="pub-meta">Kim, Woo-jung & Choi, Jiyeon. <em>The Society for Korean Language & Literary Research</em>, 200. <span class="pub-tag">Journal</span></p>
       </div>
     </li>
     <li class="pub-item" data-type="journal">
@@ -699,15 +745,64 @@
     <li class="pub-item" data-type="journal">
       <span class="pub-year">2022</span>
       <div>
+        <p class="pub-title">"Current Status and Implications of the Semantic Network of Literary Sinitic Texts in Korea and Abroad"</p>
+        <p class="pub-meta">Choi, Jiyeon, et al. <em>The Journal of Chinese Character Studies</em>, 34. <span class="pub-tag">Journal</span></p>
+      </div>
+    </li>
+    <li class="pub-item" data-type="journal">
+      <span class="pub-year">2022</span>
+      <div>
+        <p class="pub-title"><a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002914716" target="_blank" style="color:var(--ink); text-decoration:underline;">"Statistical Analysis of Papers Published in the Journal of Classical Chinese Education"</a></p>
+        <p class="pub-meta">Choi, Jiyeon, et al. <em>Journal of Chinese Characters Education in Korea</em>, 59. <span class="pub-tag">Journal</span></p>
+      </div>
+    </li>
+    <li class="pub-item" data-type="journal">
+      <span class="pub-year">2022</span>
+      <div>
+        <p class="pub-title"><a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002860446" target="_blank" style="color:var(--ink); text-decoration:underline;">"Digital Humanities Related to Chinese Classics in China: Focusing on Policy, Achievement, and Education"</a></p>
+        <p class="pub-meta">Choi, Jiyeon. <em>Journal of Chinese Characters Education in Korea</em>, 58. <span class="pub-tag">Journal</span></p>
+      </div>
+    </li>
+    <li class="pub-item" data-type="journal">
+      <span class="pub-year">2022</span>
+      <div>
         <p class="pub-title"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002823964" target="_blank" style="color:var(--ink); text-decoration:underline;">"A Study on the Changes in the Shape of the Korean Chinese Characters by Period"</a></p>
         <p class="pub-meta">Choi, Jiyeon. <em>Daedong Hanmunhak</em>, 70. <span class="pub-tag">Journal</span></p>
+      </div>
+    </li>
+    <li class="pub-item" data-type="journal">
+      <span class="pub-year">2021</span>
+      <div>
+        <p class="pub-title"><a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002776330" target="_blank" style="color:var(--ink); text-decoration:underline;">"Reviewing XML between Korean Anthologies Collections from the Perspective of Data Reprocessing"</a></p>
+        <p class="pub-meta">Choi, Jiyeon, et al. <em>HANMUNHAKRONCHIP: Journal of Korean Literature in Chinese</em>, 60. <span class="pub-tag">Journal</span></p>
+      </div>
+    </li>
+    <li class="pub-item" data-type="review">
+      <span class="pub-year">—</span>
+      <div>
+        <p class="pub-title">"Imjin War-Align: A Graph RAG and LLM-Driven Framework for Cross-Source Historical Event Alignment in Ming and Joseon Veritable Records"</p>
+        <p class="pub-meta">Choi, Ji-Yeon, Shih, Tsai-Ting, Wu, Chun-Kai, Wang, Yu-Chun & Tsai, Richard Tzong-Han. <em>Digital Scholarship in the Humanities</em>. <span class="pub-tag">Under Revision</span></p>
+      </div>
+    </li>
+    <li class="pub-item" data-type="review">
+      <span class="pub-year">—</span>
+      <div>
+        <p class="pub-title">"The Transposition and Variation of <em>History of the Loss of Vietnam</em> (越南亡國史) in the Literary Sinitic Fiction of the Taiwanese Writer Li Yitao (李逸濤): Focusing on 亡國志士 and 恩怨寶鑑 (1910)"</p>
+        <p class="pub-meta">Choi, Jiyeon. <span class="pub-tag">Under Review</span></p>
       </div>
     </li>
     <li class="pub-item" data-type="book">
       <span class="pub-year">2026</span>
       <div>
         <p class="pub-title">"From Digital Archives to Digital Humanities: Centering on the Case of Taiwan" <em>(Forthcoming)</em></p>
-        <p class="pub-meta">Choi, Jiyeon & Lee, Hae-yun. In <em>K-Humanities 2.0: New Themes in Digital Humanities</em>, National Kyungkook University Press. <span class="pub-tag">Book Chapter</span></p>
+        <p class="pub-meta">Choi, Jiyeon & Lee, Hae-yun. In <em>K-Humanities 2.0: New Themes in Digital Humanities</em>, Kyungpook National University Press. <span class="pub-tag">Book Chapter</span></p>
+      </div>
+    </li>
+    <li class="pub-item" data-type="book">
+      <span class="pub-year">2025</span>
+      <div>
+        <p class="pub-title">"Current Status and Prospects of AI-based Chinese Character Recognition Technology" <em>(Reprint)</em></p>
+        <p class="pub-meta">Kim, Woo-jung (Ed.), Choi, Jiyeon, et al. In <em>Sino-Korean Digital Humanities Vol. 3</em>. Seoul: Munyewon. <span class="pub-tag">Book Chapter</span></p>
       </div>
     </li>
     <li class="pub-item" data-type="book">
@@ -720,7 +815,7 @@
     <li class="pub-item" data-type="book">
       <span class="pub-year">2023–24</span>
       <div>
-        <p class="pub-title"><a href="https://product.kyobobook.co.kr/detail/S000202976651" target="_blank" style="color:var(--ink); text-decoration:underline;">Korean-Sino Digital Humanities Vol. 1–2</a></p>
+        <p class="pub-title"><a href="https://product.kyobobook.co.kr/detail/S000202976651" target="_blank" style="color:var(--ink); text-decoration:underline;">Sino-Korean Digital Humanities Vol. 1–2</a></p>
         <p class="pub-meta">Kim, Woo-jung (Ed.), Choi, Jiyeon, et al. (Trans.). Seoul: Munyewon. <span class="pub-tag">Translation</span></p>
       </div>
     </li>
@@ -734,6 +829,13 @@
     <span class="section-title-zh">學術發表</span>
   </div>
   <ul class="pub-list">
+    <li class="pub-item">
+      <span class="pub-year">Jul 2026</span>
+      <div>
+        <p class="pub-title"><a href="https://doi.org/10.5281/zenodo.22135613" target="_blank" style="color:var(--ink); text-decoration:underline;">"Imjin War-Align: A Graph RAG and LLM-Driven Framework for Cross-Source Event Alignment in Ming-Joseon Chronicles"</a></p>
+        <p class="pub-meta">ADHO Digital Humanities Conference 2026 (DH2026), Daejeon, Korea. <span class="pub-tag">Conference</span></p>
+      </div>
+    </li>
     <li class="pub-item">
       <span class="pub-year">Nov 2025</span>
       <div>
@@ -779,7 +881,7 @@
     <li class="pub-item">
       <span class="pub-year">May 2022</span>
       <div>
-        <p class="pub-title">"A Study on the Thousand-Character Classic (千字文) as a Chinese Primer: Focusing on the '東亞千字文荣編'"</p>
+        <p class="pub-title">"A Study on the Thousand-Character Classic (千字文) as a Chinese Primer: Focusing on the '東亞千字文萃編'"</p>
         <p class="pub-meta">第14回東アジア文化交渉学会, Japan. <span class="pub-tag">Conference</span></p>
       </div>
     </li>
@@ -797,7 +899,7 @@
 <section id="teaching" style="background: var(--paper); max-width:100%; padding: 6rem 0;">
   <div style="max-width:1100px; margin:0 auto; padding: 0 5rem;">
     <div class="section-header">
-      <h2 class="section-title">Education</h2>
+      <h2 class="section-title">Teaching</h2>
       <span class="section-title-zh">教學</span>
     </div>
     <div class="teaching-grid">
@@ -871,7 +973,7 @@
 </section>
 
 <!-- RESOURCES -->
-<section id="resources" style="background: var(--cream); max-width:100%; padding: 6rem 0;">
+<section id="resources" style="display:none; background: var(--cream); max-width:100%; padding: 6rem 0;">
   <div style="max-width:1100px; margin:0 auto; padding: 0 5rem;">
     <div class="section-header">
       <h2 class="section-title">Resources</h2>
@@ -903,10 +1005,10 @@
 <script>
 // ── Publication filter ──
 function filterPubs(type, btn) {
-  document.querySelectorAll('.pub-item').forEach(item => {
+  document.querySelectorAll('#pub-list .pub-item').forEach(item => {
     item.style.display = (type === 'all' || item.dataset.type === type) ? 'grid' : 'none';
   });
-  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('#publications .filter-btn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
 }
 
@@ -917,10 +1019,11 @@ async function loadResources() {
     const res = await fetch('links.json');
     data = await res.json();
   } catch(e) {
-    document.getElementById('resource-grid').innerHTML =
-      '<p style="color:var(--muted); grid-column:1/-1;">Resources unavailable in preview. Upload links.json to GitHub to enable.</p>';
-    return;
+    return;  // no links.json yet: keep the Resources section hidden
   }
+  if (!Array.isArray(data) || data.length === 0) return;
+  document.getElementById('resources').style.display = '';
+  document.getElementById('nav-resources').style.display = '';
   renderResources(data, 'all');
   window._resourceData = data;
 }
